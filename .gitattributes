@@ -1,0 +1,13 @@
+# Preserve the original distribution when checked out on Windows.
+* -text
+*.cs diff=csharp
+*.md diff
+*.ps1 diff
+*.json diff
+*.js diff
+*.py diff
+*.csproj diff
+*.props diff
+*.png binary
+*.wav binary
+*.ico binary

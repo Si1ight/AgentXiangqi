@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>象棋</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="../Art/*.png" LogicalName="%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../Art/*.jpg" LogicalName="%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../Art/*.wav" LogicalName="%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../Art/Seal.ico" LogicalName="Seal.ico" Condition="Exists('../Art/Seal.ico')" />
+  </ItemGroup>
+</Project>

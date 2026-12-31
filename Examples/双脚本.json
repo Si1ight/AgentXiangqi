@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "title": "跨语言交流赛",
+  "cpuMs": 500,
+  "wallMs": 0,
+  "startupMs": 10000,
+  "maxPly": 120,
+  "cycles": 1,
+  "seed": 2026,
+  "players": [
+    {
+      "name": "飞炮",
+      "program": "python.exe",
+      "args": [
+        "-u",
+        "player.py"
+      ],
+      "files": [
+        "player.py"
+      ]
+    },
+    {
+      "name": "跃马",
+      "program": "node.exe",
+      "args": [
+        "player.js"
+      ],
+      "files": [
+        "player.js"
+      ]
+    }
+  ]
+}

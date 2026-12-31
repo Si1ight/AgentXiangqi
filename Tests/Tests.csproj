@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>Checks</AssemblyName>
+    <StartupObject>Xiangqi.Checks</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Client/*.cs" Link="Client/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../Art/*.png" LogicalName="%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../Art/*.wav" LogicalName="%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../Art/Seal.ico" LogicalName="Seal.ico" />
+  </ItemGroup>
+</Project>
